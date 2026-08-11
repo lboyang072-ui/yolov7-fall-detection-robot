@@ -1,0 +1,12 @@
+torch
+torchvision
+tensorboard
+scipy>=1.7
+numpy>=1.21
+matplotlib>=3.4
+opencv-python>=4.5
+tqdm>=4.60
+Pillow>=8.2
+h5py>=2.10
+thop
+baidu-aip

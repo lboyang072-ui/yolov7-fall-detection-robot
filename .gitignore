@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Models and generated artifacts
+*.pth
+*.pt
+*.onnx
+*.engine
+logs/
+map_out/
+miou_out/
+.temp_map_out/
+img_out/
+img_crop/
+
+# Datasets and local indexes
+VOCdevkit/
+datasets/
+Medical_Datasets/
+lfw/
+2007_train.txt
+2007_val.txt
+
+# Runtime captures
+1.jpg
+*.mp4
+*.avi
+*.wav
